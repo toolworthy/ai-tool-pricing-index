@@ -1,0 +1,36 @@
+name: Weekly Pricing Index Sync
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync live pricing index from ToolWorthy.ai
+        run: python3 scripts/sync_index.py
+
+      - name: Commit pricing changes if any
+        run: |
+          if git status --porcelain | grep -q .; then
+            git config user.name "ToolWorthy Pricing Bot"
+            git config user.email "evan@toolworthy.ai"
+            git add README.md data/ categories/
+            git commit -m "chore(data): weekly AI tool pricing index sync ($(date -u +%Y-%m-%d))"
+            git push
+          else
+            echo "No pricing changes detected."
+          fi
