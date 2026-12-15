@@ -1,6 +1,6 @@
 # AI App & Website Builders — AI Pricing Index
 
-> Last synced: `2026-12-11` · Source: [ToolWorthy.ai (AI App & Website Builders)](https://www.toolworthy.ai/category/ai-app-builder) · [Interactive 3-Tool Compare](https://www.toolworthy.ai/compare)
+> Last synced: `2026-12-15` · Source: [ToolWorthy.ai (AI App & Website Builders)](https://www.toolworthy.ai/category/ai-app-builder) · [Interactive 3-Tool Compare](https://www.toolworthy.ai/compare)
 
 | Tool | Model | Verified Starting Price | Official Domain | Notes | Full Audit |
 | :--- | :--- | :--- | :--- | :--- | :--- |

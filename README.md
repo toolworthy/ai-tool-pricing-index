@@ -1,6 +1,6 @@
 # AI Tool Pricing Index (Open Dataset)
 
-[![Synced Weekly](https://img.shields.io/badge/Synced-Weekly_via_GitHub_Actions-2563eb)](.github/workflows/weekly-sync.yml) [![Tools Indexed](https://img.shields.io/badge/Tools_Indexed-174-10b981)](data/pricing.csv) [![Source](https://img.shields.io/badge/Source-ToolWorthy.ai-0f172a)](https://www.toolworthy.ai)
+[![Synced Weekly](https://img.shields.io/badge/Synced-Weekly_via_GitHub_Actions-2563eb)](.github/workflows/weekly-sync.yml) [![Tools Indexed](https://img.shields.io/badge/Tools_Indexed-173-10b981)](data/pricing.csv) [![Source](https://img.shields.io/badge/Source-ToolWorthy.ai-0f172a)](https://www.toolworthy.ai)
 
 An open-source, weekly-updated pricing index of leading AI tools — tracking **verified starting tiers, free/freemium models, custom token/credit units, and direct audit links** across major developer, agent, video, voice, and productivity categories.
 
@@ -15,8 +15,8 @@ Maintained by **[ToolWorthy.ai](https://www.toolworthy.ai)** — the independent
 
 ## Index Summary
 
-- **Last synced**: `2026-12-11`
-- **Unique tools with structured pricing**: **174** (`FREE`: 17 · `FREEMIUM`: 104 · `PAID`: 53)
+- **Last synced**: `2026-12-15`
+- **Unique tools with structured pricing**: **173** (`FREE`: 17 · `FREEMIUM`: 103 · `PAID`: 53)
 - **Categories covered**: **12**
 
 ## Browse by Category
@@ -24,10 +24,10 @@ Maintained by **[ToolWorthy.ai](https://www.toolworthy.ai)** — the independent
 | Category | Indexed Tools | Markdown Sheet | Live ToolWorthy Directory |
 | :--- | ---: | :--- | :--- |
 | **AI Coding & Code Generators** | 17 | [`categories/ai-code-generator.md`](categories/ai-code-generator.md) | [View & Filter →](https://www.toolworthy.ai/category/ai-code-generator) |
-| **AI Agents** | 14 | [`categories/ai-agent.md`](categories/ai-agent.md) | [View & Filter →](https://www.toolworthy.ai/category/ai-agent) |
+| **AI Agents** | 13 | [`categories/ai-agent.md`](categories/ai-agent.md) | [View & Filter →](https://www.toolworthy.ai/category/ai-agent) |
 | **AI Chatbots & Models** | 25 | [`categories/ai-chatbots.md`](categories/ai-chatbots.md) | [View & Filter →](https://www.toolworthy.ai/category/ai-chatbots) |
 | **AI Video Generators** | 27 | [`categories/ai-video-generator.md`](categories/ai-video-generator.md) | [View & Filter →](https://www.toolworthy.ai/category/ai-video-generator) |
-| **AI Image Generators** | 16 | [`categories/ai-image-generator.md`](categories/ai-image-generator.md) | [View & Filter →](https://www.toolworthy.ai/category/ai-image-generator) |
+| **AI Image Generators** | 15 | [`categories/ai-image-generator.md`](categories/ai-image-generator.md) | [View & Filter →](https://www.toolworthy.ai/category/ai-image-generator) |
 | **AI Voice & Audio** | 11 | [`categories/ai-voice-generator.md`](categories/ai-voice-generator.md) | [View & Filter →](https://www.toolworthy.ai/category/ai-voice-generator) |
 | **AI Writing Assistants** | 13 | [`categories/ai-writing-assistants.md`](categories/ai-writing-assistants.md) | [View & Filter →](https://www.toolworthy.ai/category/ai-writing-assistants) |
 | **AI Workflow & Automation** | 18 | [`categories/ai-workflow-generator.md`](categories/ai-workflow-generator.md) | [View & Filter →](https://www.toolworthy.ai/category/ai-workflow-generator) |
@@ -40,8 +40,8 @@ Maintained by **[ToolWorthy.ai](https://www.toolworthy.ai)** — the independent
 
 | Tool | Model | Verified Starting Price | Full Pricing & Limits |
 | :--- | :--- | :--- | :--- |
-| **Grok Build (formerly Cursor)** (`cursor.com`) | `FREEMIUM` | `From $8/mo` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/grok-build) |
 | **Codex** (`openai.com`) | `FREEMIUM` | `From $20/mo` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/codex-everywhere) |
+| **Grok Build (formerly Cursor)** (`cursor.com`) | `FREEMIUM` | `From $8/mo` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/grok-build) |
 | **Tencent Hy** (`tencent.com`) | `FREEMIUM` | `From ¥1/use` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/tencent-hy-hy4) |
 | **Muse Spark** (`meta.com`) | `FREE` | `$0 (Free)` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/muse-spark-1-3) |
 | **Claude Code** (`claude.com`) | `PAID` | `From $17/mo` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/claude-code) |
@@ -64,17 +64,17 @@ Maintained by **[ToolWorthy.ai](https://www.toolworthy.ai)** — the independent
 | **Xiaomi MiMo** (`xiaomi.com`) | `FREEMIUM` | `$0.40 per 1M input tokens (V2.5…` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/xiaomi-mimo-v2-6-pro) |
 | **Clears** (`clears.ai`) | `PAID` | `From $89/mo` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/clears) |
 
-→ See all **14** tools in [`categories/ai-agent.md`](categories/ai-agent.md).
+→ See all **13** tools in [`categories/ai-agent.md`](categories/ai-agent.md).
 
 ## AI Chatbots & Models (Top Snapshot)
 
 | Tool | Model | Verified Starting Price | Full Pricing & Limits |
 | :--- | :--- | :--- | :--- |
 | **peerco** (`peerco.app`) | `FREEMIUM` | `From $19/mo` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/peerco) |
+| **ChatGPT** (`chatgpt.com`) | `FREEMIUM` | `From $20/mo` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/chatgpt-gpt-6-3-astra) |
 | **MiniMax** (`minimax.io`) | `FREEMIUM` | `Free tier` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/minimax-m4) |
 | **Z.ai** (`z.ai`) | `FREEMIUM` | `From $18/mo` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/z-ai-glm-5-4) |
 | **Gemini** (`google.com`) | `FREEMIUM` | `$0.75 per 1M input tokens until…` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/gemini-4-hydrogen) |
-| **ChatGPT** (`chatgpt.com`) | `FREEMIUM` | `From $20/mo` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/chatgpt-gpt-6-astra) |
 | **Tencent Hy** (`tencent.com`) | `FREEMIUM` | `From ¥1/use` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/tencent-hy-hy4) |
 | **Qwen** (`qwen.ai`) | `FREEMIUM` | `From $6/mo` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/qwen-4-max) |
 | **Claude** (`claude.ai`) | `PAID` | `$4 per million input tokens` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/claude-sonnet-5-5) |

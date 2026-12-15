@@ -1,6 +1,6 @@
 # AI Agents — AI Pricing Index
 
-> Last synced: `2026-12-11` · Source: [ToolWorthy.ai (AI Agents)](https://www.toolworthy.ai/category/ai-agent) · [Interactive 3-Tool Compare](https://www.toolworthy.ai/compare)
+> Last synced: `2026-12-15` · Source: [ToolWorthy.ai (AI Agents)](https://www.toolworthy.ai/category/ai-agent) · [Interactive 3-Tool Compare](https://www.toolworthy.ai/compare)
 
 | Tool | Model | Verified Starting Price | Official Domain | Notes | Full Audit |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -17,6 +17,5 @@
 | **Oasis** | `FREEMIUM` | `From $19/mo` | `joinoasis.com` | Multiplayer AI workspace where humans and agents collaborate in rooms with… | [Pricing & Limits](https://www.toolworthy.ai/tool/oasis) |
 | **Freebuff** | `FREE` | `$0 (Free)` | `freebuff.ai` | Free coding agent suite with CLI, desktop agents, cloud workspaces, web app… | [Pricing & Limits](https://www.toolworthy.ai/tool/freebuff) |
 | **Inferock Bench** | `FREE` | `$0 (Free)` | `github.com` | Local LLM cost-tracking proxy that creates independent per-call receipts for… | [Pricing & Limits](https://www.toolworthy.ai/tool/inferock-bench) |
-| **apra-fleet** | `FREE` | `$0 (Free)` | `github.io` | Open-source MCP server and CLI for orchestrating AI agent fleets across… | [Pricing & Limits](https://www.toolworthy.ai/tool/apra-fleet) |
 
 ← Back to [Main Index](../README.md) · Explore all 1,500+ tools on [ToolWorthy.ai](https://www.toolworthy.ai)

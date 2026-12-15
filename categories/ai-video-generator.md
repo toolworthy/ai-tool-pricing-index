@@ -1,6 +1,6 @@
 # AI Video Generators — AI Pricing Index
 
-> Last synced: `2026-12-11` · Source: [ToolWorthy.ai (AI Video Generators)](https://www.toolworthy.ai/category/ai-video-generator) · [Interactive 3-Tool Compare](https://www.toolworthy.ai/compare)
+> Last synced: `2026-12-15` · Source: [ToolWorthy.ai (AI Video Generators)](https://www.toolworthy.ai/category/ai-video-generator) · [Interactive 3-Tool Compare](https://www.toolworthy.ai/compare)
 
 | Tool | Model | Verified Starting Price | Official Domain | Notes | Full Audit |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -23,8 +23,8 @@
 | **PixVerse** (`R2`) | `FREEMIUM` | `From $10/mo` | `pixverse.ai` | Generates high-quality videos from text prompts and uploaded photos using… | [Pricing & Limits](https://www.toolworthy.ai/tool/pixverse-r2) |
 | **TalkPix** | `PAID` | `From $5 one-time` | `talkpix.ai` | TalkPix is a pay-as-you-go AI creation platform with ten studios sharing one… | [Pricing & Limits](https://www.toolworthy.ai/tool/talkpix) |
 | **Runway** (`Gen-4.5`) | `FREEMIUM` | `From $12/mo` | `runwayml.com` | Runway develops AI tools for video generation and creative projects in art… | [Pricing & Limits](https://www.toolworthy.ai/tool/runway-gen-4-5) |
-| **Hailuo AI** (`H3`) | `FREEMIUM` | `$0.09 per second` | `hailuoai.video` | Generates videos and images from text prompts and uploaded photos… | [Pricing & Limits](https://www.toolworthy.ai/tool/hailuoai-video-h3) |
-| **Seedance** (`2.5`) | `FREEMIUM` | `Free tier` | `bytedance.com` | Generates multi-shot 1080p videos from text or images with stable motion and… | [Pricing & Limits](https://www.toolworthy.ai/tool/seedance-2-5) |
+| **Hailuo AI** (`2.3`) | `FREEMIUM` | `$0.09 per second` | `hailuoai.video` | Generates videos and images from text prompts and uploaded photos… | [Pricing & Limits](https://www.toolworthy.ai/tool/hailuoai-video-2-3) |
+| **Seedance** (`1.5 pro`) | `FREEMIUM` | `Free tier` | `bytedance.com` | Generates multi-shot 1080p videos from text or images with stable motion and… | [Pricing & Limits](https://www.toolworthy.ai/tool/seedance-1-5-pro) |
 | **ListingVideo** | `FREEMIUM` | `From $59/mo` | `trylistingvideo.com` | Real estate video maker that turns listing photos into branded and MLS-safe… | [Pricing & Limits](https://www.toolworthy.ai/tool/listingvideo) |
 | **ChatCut** | `FREEMIUM` | `From $25/mo` | `chatcut.io` | Edit videos with prompts and transcripts on an editable timeline with… | [Pricing & Limits](https://www.toolworthy.ai/tool/chatcut) |
 | **Grok Imagine** (`Grok Imagine Video 1.5`) | `PAID` | `From $0.08/use` | `grok.com` | xAI's AI platform for generating images and videos with native audio from… | [Pricing & Limits](https://www.toolworthy.ai/tool/grok-imagine-video-1-5) |

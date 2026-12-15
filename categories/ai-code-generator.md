@@ -1,11 +1,11 @@
 # AI Coding & Code Generators — AI Pricing Index
 
-> Last synced: `2026-12-11` · Source: [ToolWorthy.ai (AI Coding & Code Generators)](https://www.toolworthy.ai/category/ai-code-generator) · [Interactive 3-Tool Compare](https://www.toolworthy.ai/compare)
+> Last synced: `2026-12-15` · Source: [ToolWorthy.ai (AI Coding & Code Generators)](https://www.toolworthy.ai/category/ai-code-generator) · [Interactive 3-Tool Compare](https://www.toolworthy.ai/compare)
 
 | Tool | Model | Verified Starting Price | Official Domain | Notes | Full Audit |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Grok Build (formerly Cursor)** (`Grok Build (Rebrand & Agents Window Rewrite)`) | `FREEMIUM` | `From $8/mo` | `cursor.com` | SpaceXSI's AI coding platform (formerly Cursor) uniting a desktop IDE, a… | [Pricing & Limits](https://www.toolworthy.ai/tool/grok-build) |
 | **Codex** (`Everywhere`) | `FREEMIUM` | `From $20/mo` | `openai.com` | Automates coding tasks for developers, including editing files, running… | [Pricing & Limits](https://www.toolworthy.ai/tool/codex-everywhere) |
+| **Grok Build (formerly Cursor)** (`Grok Build (Rebrand & Agents Window Rewrite)`) | `FREEMIUM` | `From $8/mo` | `cursor.com` | SpaceXSI's AI coding platform (formerly Cursor) uniting a desktop IDE, a… | [Pricing & Limits](https://www.toolworthy.ai/tool/grok-build) |
 | **Tencent Hy** (`Hy4`) | `FREEMIUM` | `From ¥1/use` | `tencent.com` | Tencent Hy offers Hy4, its flagship model for reasoning and visual… | [Pricing & Limits](https://www.toolworthy.ai/tool/tencent-hy-hy4) |
 | **Muse Spark** (`Muse Spark 1.3`) | `FREE` | `$0 (Free)` | `meta.com` | Meta's natively multimodal reasoning model with Contemplating mode for… | [Pricing & Limits](https://www.toolworthy.ai/tool/muse-spark-1-3) |
 | **Claude Code** (`v2.1.289`) | `PAID` | `From $17/mo` | `claude.com` | Automates coding tasks like refactoring, bug fixes, and feature… | [Pricing & Limits](https://www.toolworthy.ai/tool/claude-code) |

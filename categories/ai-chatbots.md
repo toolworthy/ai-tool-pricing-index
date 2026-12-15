@@ -1,14 +1,14 @@
 # AI Chatbots & Models — AI Pricing Index
 
-> Last synced: `2026-12-11` · Source: [ToolWorthy.ai (AI Chatbots & Models)](https://www.toolworthy.ai/category/ai-chatbots) · [Interactive 3-Tool Compare](https://www.toolworthy.ai/compare)
+> Last synced: `2026-12-15` · Source: [ToolWorthy.ai (AI Chatbots & Models)](https://www.toolworthy.ai/category/ai-chatbots) · [Interactive 3-Tool Compare](https://www.toolworthy.ai/compare)
 
 | Tool | Model | Verified Starting Price | Official Domain | Notes | Full Audit |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **peerco** | `FREEMIUM` | `From $19/mo` | `peerco.app` | Analyzes college application drafts and essays to provide line-by-line… | [Pricing & Limits](https://www.toolworthy.ai/tool/peerco) |
+| **ChatGPT** (`GPT-6.3 Astra`) | `FREEMIUM` | `From $20/mo` | `chatgpt.com` | Generates human-like text, code, translations, and summaries from natural… | [Pricing & Limits](https://www.toolworthy.ai/tool/chatgpt-gpt-6-3-astra) |
 | **MiniMax** (`M4`) | `FREEMIUM` | `Free tier` | `minimax.io` | MiniMax combines multimodal models, API access and MiniMax Code | [Pricing & Limits](https://www.toolworthy.ai/tool/minimax-m4) |
 | **Z.ai** (`GLM-5.4`) | `FREEMIUM` | `From $18/mo` | `z.ai` | Builds websites, creates presentation slides, and analyzes data using GLM-5… | [Pricing & Limits](https://www.toolworthy.ai/tool/z-ai-glm-5-4) |
 | **Gemini** (`4 Hydrogen`) | `FREEMIUM` | `$0.75 per 1M input tokens until…` | `google.com` | Access Google's AI models directly on your phone for assistance in writing… | [Pricing & Limits](https://www.toolworthy.ai/tool/gemini-4-hydrogen) |
-| **ChatGPT** (`GPT-6 Astra`) | `FREEMIUM` | `From $20/mo` | `chatgpt.com` | Generates human-like text, code, translations, and summaries from natural… | [Pricing & Limits](https://www.toolworthy.ai/tool/chatgpt-gpt-6-astra) |
 | **Tencent Hy** (`Hy4`) | `FREEMIUM` | `From ¥1/use` | `tencent.com` | Tencent Hy offers Hy4, its flagship model for reasoning and visual… | [Pricing & Limits](https://www.toolworthy.ai/tool/tencent-hy-hy4) |
 | **Qwen** (`Qwen4-Max`) | `FREEMIUM` | `From $6/mo` | `qwen.ai` | Qwen is Alibaba's AI assistant, with Qwen4-Max for coding, complex… | [Pricing & Limits](https://www.toolworthy.ai/tool/qwen-4-max) |
 | **Claude** (`Sonnet 5.5`) | `PAID` | `$4 per million input tokens` | `claude.ai` | Claude is an AI assistant from Anthropic, designed for work, focused on… | [Pricing & Limits](https://www.toolworthy.ai/tool/claude-sonnet-5-5) |

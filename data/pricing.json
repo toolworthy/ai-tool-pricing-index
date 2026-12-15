@@ -1,7 +1,7 @@
 {
   "source": "https://www.toolworthy.ai",
-  "updatedAt": "2026-12-11",
-  "totalTools": 174,
+  "updatedAt": "2026-12-15",
+  "totalTools": 173,
   "categoriesCount": 12,
   "tools": [
     {
@@ -311,9 +311,9 @@
       "last_modified": "2026-02-22"
     },
     {
-      "slug": "chatgpt-gpt-6-astra",
+      "slug": "chatgpt-gpt-6-3-astra",
       "name": "ChatGPT",
-      "variant": "GPT-6 Astra",
+      "variant": "GPT-6.3 Astra",
       "category_slug": "ai-chatbots",
       "category_label": "AI Chatbots & Models",
       "domain": "chatgpt.com",
@@ -324,7 +324,7 @@
       "interval": "month",
       "custom_unit": "monthly subscription",
       "pricing_url": "",
-      "toolworthy_url": "https://www.toolworthy.ai/tool/chatgpt-gpt-6-astra",
+      "toolworthy_url": "https://www.toolworthy.ai/tool/chatgpt-gpt-6-3-astra",
       "summary": "Generates human-like text, code, translations, and summaries from natural language inputs across diverse…",
       "last_modified": "2025-12-16"
     },
@@ -1247,9 +1247,9 @@
       "last_modified": "2026-01-07"
     },
     {
-      "slug": "flux-3-video",
+      "slug": "flux-2",
       "name": "FLUX",
-      "variant": "3 Video",
+      "variant": ".2",
       "category_slug": "ai-image-generator",
       "category_label": "AI Image Generators",
       "domain": "bfl.ai",
@@ -1260,7 +1260,7 @@
       "interval": "custom",
       "custom_unit": "per second",
       "pricing_url": "",
-      "toolworthy_url": "https://www.toolworthy.ai/tool/flux-3-video",
+      "toolworthy_url": "https://www.toolworthy.ai/tool/flux-2",
       "summary": "Generates images from text or edits existing ones using a combination of text and image inputs",
       "last_modified": "2025-12-14"
     },
@@ -1371,24 +1371,6 @@
       "toolworthy_url": "https://www.toolworthy.ai/tool/nano-banana-3",
       "summary": "Generates and edits images from text or photos, blends multiple inputs, and applies precise local edits with…",
       "last_modified": "2026-02-27"
-    },
-    {
-      "slug": "playground-ai",
-      "name": "Playground AI",
-      "variant": "",
-      "category_slug": "ai-image-generator",
-      "category_label": "AI Image Generators",
-      "domain": "playground.ai",
-      "pricing_model": "FREEMIUM",
-      "starting_price": "From $12/mo",
-      "amount_major": "12",
-      "currency": "USD",
-      "interval": "month",
-      "custom_unit": "",
-      "pricing_url": "",
-      "toolworthy_url": "https://www.toolworthy.ai/tool/playground-ai",
-      "summary": "Generates designs and graphics like logos, t-shirts, posters, and social media assets",
-      "last_modified": "2025-10-17"
     },
     {
       "slug": "recraft-ai",
@@ -2111,9 +2093,9 @@
       "last_modified": "2026-04-06"
     },
     {
-      "slug": "hailuoai-video-h3",
+      "slug": "hailuoai-video-2-3",
       "name": "Hailuo AI",
-      "variant": "H3",
+      "variant": "2.3",
       "category_slug": "ai-video-generator",
       "category_label": "AI Video Generators",
       "domain": "hailuoai.video",
@@ -2124,7 +2106,7 @@
       "interval": "custom",
       "custom_unit": "per second",
       "pricing_url": "",
-      "toolworthy_url": "https://www.toolworthy.ai/tool/hailuoai-video-h3",
+      "toolworthy_url": "https://www.toolworthy.ai/tool/hailuoai-video-2-3",
       "summary": "Generates videos and images from text prompts and uploaded photos, supporting specific transformations like…",
       "last_modified": "2026-01-24"
     },
@@ -2291,9 +2273,9 @@
       "last_modified": "2024-09-14"
     },
     {
-      "slug": "seedance-2-5",
+      "slug": "seedance-1-5-pro",
       "name": "Seedance",
-      "variant": "2.5",
+      "variant": "1.5 pro",
       "category_slug": "ai-video-generator",
       "category_label": "AI Video Generators",
       "domain": "bytedance.com",
@@ -2304,7 +2286,7 @@
       "interval": "",
       "custom_unit": "",
       "pricing_url": "",
-      "toolworthy_url": "https://www.toolworthy.ai/tool/seedance-2-5",
+      "toolworthy_url": "https://www.toolworthy.ai/tool/seedance-1-5-pro",
       "summary": "Generates multi-shot 1080p videos from text or images with stable motion and precise prompt following",
       "last_modified": "2026-02-12"
     },

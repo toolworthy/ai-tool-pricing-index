@@ -1,6 +1,6 @@
 # AI Workflow & Automation — AI Pricing Index
 
-> Last synced: `2026-12-11` · Source: [ToolWorthy.ai (AI Workflow & Automation)](https://www.toolworthy.ai/category/ai-workflow-generator) · [Interactive 3-Tool Compare](https://www.toolworthy.ai/compare)
+> Last synced: `2026-12-15` · Source: [ToolWorthy.ai (AI Workflow & Automation)](https://www.toolworthy.ai/category/ai-workflow-generator) · [Interactive 3-Tool Compare](https://www.toolworthy.ai/compare)
 
 | Tool | Model | Verified Starting Price | Official Domain | Notes | Full Audit |
 | :--- | :--- | :--- | :--- | :--- | :--- |
