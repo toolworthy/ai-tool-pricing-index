@@ -1,7 +1,7 @@
 {
   "source": "https://www.toolworthy.ai",
-  "updatedAt": "2026-12-15",
-  "totalTools": 173,
+  "updatedAt": "2026-12-21",
+  "totalTools": 177,
   "categoriesCount": 12,
   "tools": [
     {
@@ -311,6 +311,24 @@
       "last_modified": "2026-02-22"
     },
     {
+      "slug": "ui-bakery",
+      "name": "UI Bakery",
+      "variant": "",
+      "category_slug": "ai-app-builder",
+      "category_label": "AI App & Website Builders",
+      "domain": "uibakery.io",
+      "pricing_model": "FREEMIUM",
+      "starting_price": "Free tier",
+      "amount_major": "",
+      "currency": "",
+      "interval": "",
+      "custom_unit": "",
+      "pricing_url": "",
+      "toolworthy_url": "https://www.toolworthy.ai/tool/ui-bakery",
+      "summary": "Generate data-driven web applications quickly by providing a prompt",
+      "last_modified": "2024-09-14"
+    },
+    {
       "slug": "chatgpt-gpt-6-3-astra",
       "name": "ChatGPT",
       "variant": "GPT-6.3 Astra",
@@ -365,9 +383,9 @@
       "last_modified": "2026-05-27"
     },
     {
-      "slug": "deepseek-v4-1-flash-1017",
+      "slug": "deepseek-v4-1-flash-1214",
       "name": "DeepSeek",
-      "variant": "DeepSeek-V4.1-Flash-1017",
+      "variant": "DeepSeek-V4.1-Flash-1214",
       "category_slug": "ai-chatbots",
       "category_label": "AI Chatbots & Models",
       "domain": "deepseek.com",
@@ -378,7 +396,7 @@
       "interval": "custom",
       "custom_unit": "per 1M off-peak cache-miss input tokens",
       "pricing_url": "",
-      "toolworthy_url": "https://www.toolworthy.ai/tool/deepseek-v4-1-flash-1017",
+      "toolworthy_url": "https://www.toolworthy.ai/tool/deepseek-v4-1-flash-1214",
       "summary": "Delivers open-weight V4 frontier models (Pro 1",
       "last_modified": "2026-04-25"
     },
@@ -709,7 +727,7 @@
     {
       "slug": "claude-code",
       "name": "Claude Code",
-      "variant": "v2.1.289",
+      "variant": "v2.1.349",
       "category_slug": "ai-code-generator",
       "category_label": "AI Coding & Code Generators",
       "domain": "claude.com",
@@ -1011,6 +1029,24 @@
       "toolworthy_url": "https://www.toolworthy.ai/tool/athenic-ai",
       "summary": "Agentic data analyst that connects business apps, SQL databases, and files to generate dashboards, reports…",
       "last_modified": "2026-06-14"
+    },
+    {
+      "slug": "batchdata",
+      "name": "BatchData",
+      "variant": "",
+      "category_slug": "ai-data-analysis",
+      "category_label": "AI Data Analysis",
+      "domain": "batchdata.io",
+      "pricing_model": "PAID",
+      "starting_price": "From $1000/mo",
+      "amount_major": "1000",
+      "currency": "USD",
+      "interval": "month",
+      "custom_unit": "",
+      "pricing_url": "",
+      "toolworthy_url": "https://www.toolworthy.ai/tool/batchdata",
+      "summary": "U",
+      "last_modified": "2026-11-25"
     },
     {
       "slug": "docusmart-ai",
@@ -1337,9 +1373,27 @@
       "last_modified": "2024-09-14"
     },
     {
-      "slug": "midjourney-v7",
+      "slug": "makemybookcover",
+      "name": "MakeMyBookCover",
+      "variant": "",
+      "category_slug": "ai-image-generator",
+      "category_label": "AI Image Generators",
+      "domain": "makemybookcover.com",
+      "pricing_model": "FREEMIUM",
+      "starting_price": "From $14 one-time",
+      "amount_major": "14",
+      "currency": "USD",
+      "interval": "one_time",
+      "custom_unit": "",
+      "pricing_url": "",
+      "toolworthy_url": "https://www.toolworthy.ai/tool/makemybookcover",
+      "summary": "AI book cover generator for Amazon KDP authors — trained on bestsellers by genre, exporting print-ready PNG…",
+      "last_modified": "2026-05-19"
+    },
+    {
+      "slug": "midjourney-v9",
       "name": "MidJourney",
-      "variant": "V7",
+      "variant": "V9",
       "category_slug": "ai-image-generator",
       "category_label": "AI Image Generators",
       "domain": "midjourney.com",
@@ -1350,7 +1404,7 @@
       "interval": "month",
       "custom_unit": "",
       "pricing_url": "",
-      "toolworthy_url": "https://www.toolworthy.ai/tool/midjourney-v7",
+      "toolworthy_url": "https://www.toolworthy.ai/tool/midjourney-v9",
       "summary": "Midjourney is an independent research lab focusing on design and AI to enhance human creativity and thought",
       "last_modified": "2026-01-08"
     },
@@ -2129,6 +2183,24 @@
       "last_modified": "2026-04-25"
     },
     {
+      "slug": "klingai-4-5-preview",
+      "name": "KLING AI",
+      "variant": "4.5 Preview",
+      "category_slug": "ai-video-generator",
+      "category_label": "AI Video Generators",
+      "domain": "klingai.com",
+      "pricing_model": "FREEMIUM",
+      "starting_price": "From $6.99/mo",
+      "amount_major": "6.99",
+      "currency": "USD",
+      "interval": "month",
+      "custom_unit": "",
+      "pricing_url": "",
+      "toolworthy_url": "https://www.toolworthy.ai/tool/klingai-4-5-preview",
+      "summary": "KLING AI is a Next-Generation AI Creative Studio offering AI-generated images and videos, powered by KOLORS®…",
+      "last_modified": "2024-11-04"
+    },
+    {
       "slug": "listingvideo",
       "name": "ListingVideo",
       "variant": "",
@@ -2273,9 +2345,9 @@
       "last_modified": "2024-09-14"
     },
     {
-      "slug": "seedance-1-5-pro",
+      "slug": "seedance-2-6",
       "name": "Seedance",
-      "variant": "1.5 pro",
+      "variant": "2.6",
       "category_slug": "ai-video-generator",
       "category_label": "AI Video Generators",
       "domain": "bytedance.com",
@@ -2286,7 +2358,7 @@
       "interval": "",
       "custom_unit": "",
       "pricing_url": "",
-      "toolworthy_url": "https://www.toolworthy.ai/tool/seedance-1-5-pro",
+      "toolworthy_url": "https://www.toolworthy.ai/tool/seedance-2-6",
       "summary": "Generates multi-shot 1080p videos from text or images with stable motion and precise prompt following",
       "last_modified": "2026-02-12"
     },

@@ -1,9 +1,11 @@
 # AI Video Generators — AI Pricing Index
 
-> Last synced: `2026-12-15` · Source: [ToolWorthy.ai (AI Video Generators)](https://www.toolworthy.ai/category/ai-video-generator) · [Interactive 3-Tool Compare](https://www.toolworthy.ai/compare)
+> Last synced: `2026-12-21` · Source: [ToolWorthy.ai (AI Video Generators)](https://www.toolworthy.ai/category/ai-video-generator) · [Interactive 3-Tool Compare](https://www.toolworthy.ai/compare)
 
 | Tool | Model | Verified Starting Price | Official Domain | Notes | Full Audit |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Seedance** (`2.6`) | `FREEMIUM` | `Free tier` | `bytedance.com` | Generates multi-shot 1080p videos from text or images with stable motion and… | [Pricing & Limits](https://www.toolworthy.ai/tool/seedance-2-6) |
+| **KLING AI** (`4.5 Preview`) | `FREEMIUM` | `From $6.99/mo` | `klingai.com` | KLING AI is a Next-Generation AI Creative Studio offering AI-generated… | [Pricing & Limits](https://www.toolworthy.ai/tool/klingai-4-5-preview) |
 | **AI Short Drama** | `FREEMIUM` | `From $5.99 one-time` | `aishortdrama.org` | Draft a free micro-drama script and render 15–60 second vertical episodes… | [Pricing & Limits](https://www.toolworthy.ai/tool/ai-short-drama) |
 | **Viral Video AI** | `PAID` | `From $9.99 one-time` | `viralvideoai.org` | Browse a dated chart of video trends, cast each role from a portrait, and… | [Pricing & Limits](https://www.toolworthy.ai/tool/viral-video-ai) |
 | **Gemini Omni** (`Gemini Omni 1.2 Flash`) | `FREEMIUM` | `Free tier` | `deepmind.google` | Gemini Omni is Google's multi-modal AI video model that edits and creates… | [Pricing & Limits](https://www.toolworthy.ai/tool/gemini-omni-1-2-flash) |
@@ -24,7 +26,6 @@
 | **TalkPix** | `PAID` | `From $5 one-time` | `talkpix.ai` | TalkPix is a pay-as-you-go AI creation platform with ten studios sharing one… | [Pricing & Limits](https://www.toolworthy.ai/tool/talkpix) |
 | **Runway** (`Gen-4.5`) | `FREEMIUM` | `From $12/mo` | `runwayml.com` | Runway develops AI tools for video generation and creative projects in art… | [Pricing & Limits](https://www.toolworthy.ai/tool/runway-gen-4-5) |
 | **Hailuo AI** (`2.3`) | `FREEMIUM` | `$0.09 per second` | `hailuoai.video` | Generates videos and images from text prompts and uploaded photos… | [Pricing & Limits](https://www.toolworthy.ai/tool/hailuoai-video-2-3) |
-| **Seedance** (`1.5 pro`) | `FREEMIUM` | `Free tier` | `bytedance.com` | Generates multi-shot 1080p videos from text or images with stable motion and… | [Pricing & Limits](https://www.toolworthy.ai/tool/seedance-1-5-pro) |
 | **ListingVideo** | `FREEMIUM` | `From $59/mo` | `trylistingvideo.com` | Real estate video maker that turns listing photos into branded and MLS-safe… | [Pricing & Limits](https://www.toolworthy.ai/tool/listingvideo) |
 | **ChatCut** | `FREEMIUM` | `From $25/mo` | `chatcut.io` | Edit videos with prompts and transcripts on an editable timeline with… | [Pricing & Limits](https://www.toolworthy.ai/tool/chatcut) |
 | **Grok Imagine** (`Grok Imagine Video 1.5`) | `PAID` | `From $0.08/use` | `grok.com` | xAI's AI platform for generating images and videos with native audio from… | [Pricing & Limits](https://www.toolworthy.ai/tool/grok-imagine-video-1-5) |

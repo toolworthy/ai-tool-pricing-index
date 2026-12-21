@@ -1,6 +1,6 @@
 # AI App & Website Builders — AI Pricing Index
 
-> Last synced: `2026-12-15` · Source: [ToolWorthy.ai (AI App & Website Builders)](https://www.toolworthy.ai/category/ai-app-builder) · [Interactive 3-Tool Compare](https://www.toolworthy.ai/compare)
+> Last synced: `2026-12-21` · Source: [ToolWorthy.ai (AI App & Website Builders)](https://www.toolworthy.ai/category/ai-app-builder) · [Interactive 3-Tool Compare](https://www.toolworthy.ai/compare)
 
 | Tool | Model | Verified Starting Price | Official Domain | Notes | Full Audit |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -14,5 +14,6 @@
 | **Replit** | `FREEMIUM` | `From $20/mo` | `replit.com` | Replit is a collaborative IDE with 50+ programming languages, offering… | [Pricing & Limits](https://www.toolworthy.ai/tool/replit) |
 | **Bravo Studio** | `FREEMIUM` | `Free tier` | `bravostudio.app` | Bravo Studio is a Figma plugin that converts designs into interactive… | [Pricing & Limits](https://www.toolworthy.ai/tool/bravo-studio) |
 | **Brancher.ai** | `FREEMIUM` | `Free tier` | `brancher.ai` | Brancher | [Pricing & Limits](https://www.toolworthy.ai/tool/brancherai) |
+| **UI Bakery** | `FREEMIUM` | `Free tier` | `uibakery.io` | Generate data-driven web applications quickly by providing a prompt | [Pricing & Limits](https://www.toolworthy.ai/tool/ui-bakery) |
 
 ← Back to [Main Index](../README.md) · Explore all 1,500+ tools on [ToolWorthy.ai](https://www.toolworthy.ai)

@@ -1,12 +1,12 @@
 # AI Agents — AI Pricing Index
 
-> Last synced: `2026-12-15` · Source: [ToolWorthy.ai (AI Agents)](https://www.toolworthy.ai/category/ai-agent) · [Interactive 3-Tool Compare](https://www.toolworthy.ai/compare)
+> Last synced: `2026-12-21` · Source: [ToolWorthy.ai (AI Agents)](https://www.toolworthy.ai/category/ai-agent) · [Interactive 3-Tool Compare](https://www.toolworthy.ai/compare)
 
 | Tool | Model | Verified Starting Price | Official Domain | Notes | Full Audit |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Muse Spark** (`Muse Spark 1.3`) | `FREE` | `$0 (Free)` | `meta.com` | Meta's natively multimodal reasoning model with Contemplating mode for… | [Pricing & Limits](https://www.toolworthy.ai/tool/muse-spark-1-3) |
 | **MiniMax** (`M4`) | `FREEMIUM` | `Free tier` | `minimax.io` | MiniMax combines multimodal models, API access and MiniMax Code | [Pricing & Limits](https://www.toolworthy.ai/tool/minimax-m4) |
 | **Tencent Hy** (`Hy4`) | `FREEMIUM` | `From ¥1/use` | `tencent.com` | Tencent Hy offers Hy4, its flagship model for reasoning and visual… | [Pricing & Limits](https://www.toolworthy.ai/tool/tencent-hy-hy4) |
-| **Muse Spark** (`Muse Spark 1.3`) | `FREE` | `$0 (Free)` | `meta.com` | Meta's natively multimodal reasoning model with Contemplating mode for… | [Pricing & Limits](https://www.toolworthy.ai/tool/muse-spark-1-3) |
 | **superbot** | `FREEMIUM` | `Free tier` | `superbot.gg` | Personal AI agent that handles web and computer tasks, runs recurring jobs… | [Pricing & Limits](https://www.toolworthy.ai/tool/superbot) |
 | **Manus** (`Manus 2.0`) | `FREEMIUM` | `From $20/mo` | `manus.im` | Brings Manus's AI agent onto your Mac or PC with genuine terminal execution… | [Pricing & Limits](https://www.toolworthy.ai/tool/manus-im-2-0) |
 | **Muse by Meta** | `FREEMIUM` | `Free tier` | `meta.com` | Meta's personal AI agent handles web and connected-app tasks, continues in… | [Pricing & Limits](https://www.toolworthy.ai/tool/meta-muse) |

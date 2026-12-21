@@ -1,9 +1,10 @@
 # AI Data Analysis — AI Pricing Index
 
-> Last synced: `2026-12-15` · Source: [ToolWorthy.ai (AI Data Analysis)](https://www.toolworthy.ai/category/ai-data-analysis) · [Interactive 3-Tool Compare](https://www.toolworthy.ai/compare)
+> Last synced: `2026-12-21` · Source: [ToolWorthy.ai (AI Data Analysis)](https://www.toolworthy.ai/category/ai-data-analysis) · [Interactive 3-Tool Compare](https://www.toolworthy.ai/compare)
 
 | Tool | Model | Verified Starting Price | Official Domain | Notes | Full Audit |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **BatchData** | `PAID` | `From $1000/mo` | `batchdata.io` | U | [Pricing & Limits](https://www.toolworthy.ai/tool/batchdata) |
 | **Inferock Bench** | `FREE` | `$0 (Free)` | `github.com` | Local LLM cost-tracking proxy that creates independent per-call receipts for… | [Pricing & Limits](https://www.toolworthy.ai/tool/inferock-bench) |
 | **Soup CLI** | `FREE` | `$0 (Free)` | `trysoup.dev` | Free Apache-2 | [Pricing & Limits](https://www.toolworthy.ai/tool/soup-cli) |
 | **PromptQL** | `FREEMIUM` | `$0.14 per OLU` | `promptql.io` | Multiplayer AI workspace for shared threads, team context, data connectors… | [Pricing & Limits](https://www.toolworthy.ai/tool/promptql) |
