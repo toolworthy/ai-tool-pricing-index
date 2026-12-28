@@ -1,6 +1,6 @@
 # AI Tool Pricing Index (Open Dataset)
 
-[![Synced Weekly](https://img.shields.io/badge/Synced-Weekly_via_GitHub_Actions-2563eb)](.github/workflows/weekly-sync.yml) [![Tools Indexed](https://img.shields.io/badge/Tools_Indexed-178-10b981)](data/pricing.csv) [![Deep Audits](https://img.shields.io/badge/Deep_Audits-3-f59e0b)](data/audits.csv) [![Source](https://img.shields.io/badge/Source-ToolWorthy.ai-0f172a)](https://www.toolworthy.ai)
+[![Synced Weekly](https://img.shields.io/badge/Synced-Weekly_via_GitHub_Actions-2563eb)](.github/workflows/weekly-sync.yml) [![Tools Indexed](https://img.shields.io/badge/Tools_Indexed-178-10b981)](data/pricing.csv) [![Deep Audits](https://img.shields.io/badge/Deep_Audits-4-f59e0b)](data/audits.csv) [![Source](https://img.shields.io/badge/Source-ToolWorthy.ai-0f172a)](https://www.toolworthy.ai)
 
 An open-source, weekly-updated pricing index of leading AI tools — tracking **verified true month-to-month prices, free-tier limits, weekly/annual billing traps, and `$0` open-source / BYOK alternatives** across major developer, agent, video, voice, and productivity categories.
 
@@ -19,13 +19,14 @@ Maintained by **[ToolWorthy.ai](https://www.toolworthy.ai)** — the independent
 | :--- | :--- | :--- | :--- | :--- |
 | **Best Free AI Article Summarizer (2026): True Monthly Pricing & Free-Cap Audit** | Google NotebookLM ($0) + Chrome Built-in Gemini Side Panel ($0) | Wordtune caps free at 3 summaries/mo and still caps its $13.99/mo Advanced tier at 15 summaries/mo… | [`audits/best-free-ai-article-summarizer-2026.md`](audits/best-free-ai-article-summarizer-2026.md) | [Live Matrix →](https://www.toolworthy.ai/blog/best-ai-article-summarizer) |
 | **Best AI Job Application Tools (2026): Weekly Billing Math & Auto-Apply Ban Risk Audit** | Simplify Core ($0) + Teal Free Forever ($0) + Jobscan Free (5 ATS scans/mo) | Weekly auto-renew traps turn $13–$19.99/wk into $56–$86/mo (~2x monthly rates); mass auto-apply bots… | [`audits/best-ai-job-application-tools-2026.md`](audits/best-ai-job-application-tools-2026.md) | [Live Matrix →](https://www.toolworthy.ai/blog/best-ai-job-application-tools) |
+| **Best AI Tools for Small Business (2026): Cut $90/Seat Subscription Bloat Audit** | Google Workspace Standard ($16.80/mo monthly / $14 annual) + Canva Pro Solo ($18/mo / $12 annual) + Zapier Free ($0) | Base-license stacking (M365 Copilot +$21–$30/user/mo on top of M365), Google Workspace $7 Starter… | [`audits/best-ai-tools-for-business-2026.md`](audits/best-ai-tools-for-business-2026.md) | [Live Matrix →](https://www.toolworthy.ai/blog/best-ai-tools-for-business) |
 | **AI Voice Agent Real Per-Minute Cost Breakdown (2026): The $0.05/min Hosting Illusion** | LiveKit Agents ($0 OSS self-host) for scale; Retell / Vapi for fast managed launch | Platform hosting headlines '$0.05/min', but stacked STT + LLM tokens + neural TTS + SIP/telephony push… | [`audits/best-ai-voice-agents-pricing-2026.md`](audits/best-ai-voice-agents-pricing-2026.md) | [Live Matrix →](https://www.toolworthy.ai/blog/best-ai-voice-agents) |
 
 ## Index Summary
 
 - **Last synced**: `2026-12-28`
 - **Unique tools with structured pricing**: **178** (`FREE`: 17 · `FREEMIUM`: 106 · `PAID`: 55)
-- **Deep true-monthly billing audits**: **3** ([`data/audits.csv`](data/audits.csv))
+- **Deep true-monthly billing audits**: **4** ([`data/audits.csv`](data/audits.csv))
 - **Categories covered**: **12**
 
 ## Browse by Category
