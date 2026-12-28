@@ -1,0 +1,206 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-28",
+  "policy": "True month-to-month prices headlined first; annual-billed effective prices labeled explicitly; zero pay-to-rank.",
+  "audits": [
+    {
+      "slug": "best-free-ai-article-summarizer-2026",
+      "title": "Best Free AI Article Summarizer (2026): True Monthly Pricing & Free-Cap Audit",
+      "targetQuery": "best free ai article summarizer",
+      "auditedAt": "2026-12-28",
+      "canonicalUrl": "https://www.toolworthy.ai/blog/best-ai-article-summarizer",
+      "youtubeUrl": "https://youtu.be/LTjp36BxOgs",
+      "winner": "Google NotebookLM ($0) + Chrome Built-in Gemini Side Panel ($0)",
+      "keyTrap": "Wordtune caps free at 3 summaries/mo and still caps its $13.99/mo Advanced tier at 15 summaries/mo; QuillBot cuts free inputs at 1,200 words.",
+      "summary": "Independent December 2026 audit of 8 popular AI article summarizers on true month-to-month billing, free word/count caps, citation grounding, and paywalled-tab access.",
+      "tools": [
+        {
+          "name": "Google NotebookLM",
+          "domain": "notebooklm.google",
+          "freeLimit": "100 notebooks, 50 sources/book, 500K words (200 MB)/source + clickable [1] citations",
+          "trueMonthlyPrice": "$0 (Plus ~$4.99/mo, Pro ~$19.99/mo)",
+          "billingTrap": "None on free core; requires Google account",
+          "verdict": "PASS — $0 Overall Winner"
+        },
+        {
+          "name": "Chrome Gemini Side Panel",
+          "domain": "google.com/chrome",
+          "freeLimit": "Built into Chrome; reads live rendered logged-in tabs",
+          "trueMonthlyPrice": "$0",
+          "billingTrap": "None; avoids 403 anti-bot URL fetch walls",
+          "verdict": "PASS — Best for Paywalled Tabs"
+        },
+        {
+          "name": "Wordtune",
+          "domain": "wordtune.com",
+          "freeLimit": "3 AI summarizations / month",
+          "trueMonthlyPrice": "$13.99/mo Advanced · $19.99/mo Unlimited",
+          "billingTrap": "$13.99/mo Advanced STILL caps you at 15 summaries/mo (~$0.93/summary)",
+          "verdict": "FAIL — Paid Tier Still Capped"
+        },
+        {
+          "name": "QuillBot Summarizer",
+          "domain": "quillbot.com",
+          "freeLimit": "1,200 words per summary (no-signup box)",
+          "trueMonthlyPrice": "$19.95/mo monthly ($8.33/mo annual)",
+          "billingTrap": "Paid plan still caps inputs at 6,000 words; monthly is 2.4x annual headline",
+          "verdict": "FAIL — Strict Word Caps"
+        },
+        {
+          "name": "Readwise Reader",
+          "domain": "readwise.io",
+          "freeLimit": "30-day free trial only (no permanent free tier)",
+          "trueMonthlyPrice": "$8.99/mo Reader-only · $12.99/mo Full monthly",
+          "billingTrap": "No free forever tier; best only if you need an Obsidian/read-it-later archive",
+          "verdict": "TRIAL ONLY — Niche Archive"
+        },
+        {
+          "name": "Glasp",
+          "domain": "glasp.co",
+          "freeLimit": "Unlimited highlights; ~3 basic AI summaries/day",
+          "trueMonthlyPrice": "$15/mo monthly ($12.50/mo annual)",
+          "billingTrap": "Heavy readers hit daily summary wall quickly",
+          "verdict": "NICHE — Social Highlighting"
+        },
+        {
+          "name": "SciSpace",
+          "domain": "scispace.com",
+          "freeLimit": "100 non-rolling credits/month",
+          "trueMonthlyPrice": "$20/mo monthly ($12/mo annual)",
+          "billingTrap": "Unused monthly credits expire; best reserved for academic PDFs & equations",
+          "verdict": "NICHE — Academic PDFs"
+        },
+        {
+          "name": "Perplexity / ChatGPT Free",
+          "domain": "perplexity.ai",
+          "freeLimit": "Free baseline public URL & pasted-text briefs",
+          "trueMonthlyPrice": "$0 ($20/mo Pro / Plus)",
+          "billingTrap": "Public URLs blocked on paywalled sites (use Chrome Gemini instead)",
+          "verdict": "PASS — Everyday Baseline"
+        }
+      ]
+    },
+    {
+      "slug": "best-ai-job-application-tools-2026",
+      "title": "Best AI Job Application Tools (2026): Weekly Billing Math & Auto-Apply Ban Risk Audit",
+      "targetQuery": "best ai job application tools",
+      "auditedAt": "2026-12-28",
+      "canonicalUrl": "https://www.toolworthy.ai/blog/best-ai-job-application-tools",
+      "youtubeUrl": "https://youtu.be/_tQJhM_FweI",
+      "winner": "Simplify Core ($0) + Teal Free Forever ($0) + Jobscan Free (5 ATS scans/mo)",
+      "keyTrap": "Weekly auto-renew traps turn $13–$19.99/wk into $56–$86/mo (~2x monthly rates); mass auto-apply bots risk LinkedIn bans and split Auto Apply into $49–$99/mo add-ons.",
+      "summary": "Independent December 2026 audit of 8 AI job application tools separating safe 1-click ATS autofill copilots from risky mass auto-apply bots, with verified true monthly billing math.",
+      "tools": [
+        {
+          "name": "Simplify (Core / Simplify+)",
+          "domain": "simplify.jobs",
+          "freeLimit": "$0 unlimited manual 1-click autofill (Workday, Greenhouse, Lever, iCIMS) + tracker",
+          "trueMonthlyPrice": "$0 core · Simplify+: $19.99/wk (~$86/mo) or $39.99/mo ($89.99/qtr)",
+          "billingTrap": "Weekly plan costs >2x Simplify's own $39.99/mo rate; no free trial on paid",
+          "verdict": "PASS ($0 Core) / TRAP (Weekly Paid)"
+        },
+        {
+          "name": "Teal (Free / Teal+)",
+          "domain": "tealhq.com",
+          "freeLimit": "Free Forever unlimited job tracking & master resumes",
+          "trueMonthlyPrice": "$0 free · Teal+: $13/7d (~$56/mo) vs $29/30d ($79/90d, $179/yr)",
+          "billingTrap": "7-day auto-renew nearly doubles Teal's own $29/30-day rate",
+          "verdict": "PASS ($0 Free) / Use $29/30d Only"
+        },
+        {
+          "name": "Huntr",
+          "domain": "huntr.co",
+          "freeLimit": "100 tracked jobs + 2 tailored resumes + free PDF export",
+          "trueMonthlyPrice": "$40/mo monthly ($90/3mo, $160/6mo)",
+          "billingTrap": "No weekly trap, but flat $40/mo is steep for a Kanban tracker alone",
+          "verdict": "NICHE — Visual Kanban"
+        },
+        {
+          "name": "Jobscan",
+          "domain": "jobscan.co",
+          "freeLimit": "5 ATS keyword scans / month",
+          "trueMonthlyPrice": "$49.95/mo monthly · $89.95/3mo quarterly",
+          "billingTrap": "7-day free trial ONLY unlocks on the $89.95 quarterly plan, not monthly",
+          "verdict": "NICHE — Diagnostic ATS Check"
+        },
+        {
+          "name": "AIApply",
+          "domain": "aiapply.co",
+          "freeLimit": "No free auto-apply tier",
+          "trueMonthlyPrice": "$29/mo Toolkit + $49–$99/mo separate Auto Apply add-on",
+          "billingTrap": "Base $29/mo plan EXCLUDES Auto Apply; billed as separate credit add-on",
+          "verdict": "HIGH RISK — Split Add-On + Spam Flags"
+        },
+        {
+          "name": "LazyApply",
+          "domain": "lazyapply.com",
+          "freeLimit": "No free tier",
+          "trueMonthlyPrice": "$99 / $149 / $999 per year upfront (annual only)",
+          "billingTrap": "Refund void after 100 apps or 30 days; extreme LinkedIn Easy Apply ban risk",
+          "verdict": "FAIL — Annual Lock-In + Ban Risk"
+        },
+        {
+          "name": "JobCopilot",
+          "domain": "jobcopilot.com",
+          "freeLimit": "No free plan",
+          "trueMonthlyPrice": "$8.90–$12.90/week (~$38–$56/mo)",
+          "billingTrap": "Weekly auto-renewal; unsupervised mass apply requires daily filter audits",
+          "verdict": "HIGH RISK — Weekly Auto-Renew"
+        },
+        {
+          "name": "ChatGPT / Claude Free (Guardrail Prompt)",
+          "domain": "chatgpt.com",
+          "freeLimit": "Free tier tailored bullets & cover answers",
+          "trueMonthlyPrice": "$0 ($20/mo Plus / Pro)",
+          "billingTrap": "Unchecked prompts invent metrics — enforce strict cite-only-resume prompt guardrail",
+          "verdict": "PASS — $0 Tailoring Layer"
+        }
+      ]
+    },
+    {
+      "slug": "best-ai-voice-agents-pricing-2026",
+      "title": "AI Voice Agent Real Per-Minute Cost Breakdown (2026): The $0.05/min Hosting Illusion",
+      "targetQuery": "best ai voice agents pricing",
+      "auditedAt": "2026-12-21",
+      "canonicalUrl": "https://www.toolworthy.ai/blog/best-ai-voice-agents",
+      "youtubeUrl": "https://www.youtube.com/shorts/OUg9ZSwPefg",
+      "winner": "LiveKit Agents ($0 OSS self-host) for scale; Retell / Vapi for fast managed launch",
+      "keyTrap": "Platform hosting headlines '$0.05/min', but stacked STT + LLM tokens + neural TTS + SIP/telephony push real calls to $0.08–$0.31/min, plus $500–$2,000/mo for HIPAA BAA.",
+      "summary": "True all-in per-minute cost breakdown across managed and open-source AI voice agent stacks (Vapi, Retell AI, Bland AI, LiveKit Agents).",
+      "tools": [
+        {
+          "name": "Vapi",
+          "domain": "vapi.ai",
+          "freeLimit": "Starter pay-as-you-go credit",
+          "trueMonthlyPrice": "$0.05/min hosting -> ~$0.13–$0.31/min all-in",
+          "billingTrap": "STT, LLM, TTS, and telephony billed separately on top of $0.05/min orchestration",
+          "verdict": "MANAGED — Budget 3–6x Headline"
+        },
+        {
+          "name": "Retell AI",
+          "domain": "retellai.com",
+          "freeLimit": "Starter test credits",
+          "trueMonthlyPrice": "$0.07+/min base -> ~$0.10–$0.22/min all-in",
+          "billingTrap": "Voice engine + LLM + concurrency add-ons; HIPAA BAA adds enterprise surcharge",
+          "verdict": "MANAGED — Predictable Tiering"
+        },
+        {
+          "name": "Bland AI",
+          "domain": "bland.ai",
+          "freeLimit": "Trial call credits",
+          "trueMonthlyPrice": "$0.09/min connected + plan minimums",
+          "billingTrap": "Transfer/voicemail & dedicated concurrency add up at volume",
+          "verdict": "MANAGED — Outbound Heavy"
+        },
+        {
+          "name": "LiveKit Agents (OSS)",
+          "domain": "livekit.io",
+          "freeLimit": "Apache-2.0 open-source framework + Cloud free tier",
+          "trueMonthlyPrice": "$0 framework + raw BYOK API cost (~$0.05–$0.11/min)",
+          "billingTrap": "Requires engineering ownership of WebRTC/SIP & provider keys",
+          "verdict": "PASS — Lowest Cost at Scale"
+        }
+      ]
+    }
+  ]
+}

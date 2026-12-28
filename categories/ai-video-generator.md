@@ -1,6 +1,6 @@
 # AI Video Generators — AI Pricing Index
 
-> Last synced: `2026-12-21` · Source: [ToolWorthy.ai (AI Video Generators)](https://www.toolworthy.ai/category/ai-video-generator) · [Interactive 3-Tool Compare](https://www.toolworthy.ai/compare)
+> Last synced: `2026-12-28` · Source: [ToolWorthy.ai (AI Video Generators)](https://www.toolworthy.ai/category/ai-video-generator) · [Interactive 3-Tool Compare](https://www.toolworthy.ai/compare)
 
 | Tool | Model | Verified Starting Price | Official Domain | Notes | Full Audit |
 | :--- | :--- | :--- | :--- | :--- | :--- |

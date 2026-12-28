@@ -1,10 +1,11 @@
 # AI SEO & Marketing — AI Pricing Index
 
-> Last synced: `2026-12-21` · Source: [ToolWorthy.ai (AI SEO & Marketing)](https://www.toolworthy.ai/category/ai-seo) · [Interactive 3-Tool Compare](https://www.toolworthy.ai/compare)
+> Last synced: `2026-12-28` · Source: [ToolWorthy.ai (AI SEO & Marketing)](https://www.toolworthy.ai/category/ai-seo) · [Interactive 3-Tool Compare](https://www.toolworthy.ai/compare)
 
 | Tool | Model | Verified Starting Price | Official Domain | Notes | Full Audit |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Rankin AI** | `PAID` | `From $39/mo` | `rankinai.io` | AI visibility and GEO platform tracking brand mentions across ChatGPT… | [Pricing & Limits](https://www.toolworthy.ai/tool/rankin-ai) |
+| **Robynn AI** | `FREEMIUM` | `From $359/mo` | `robynn.ai` | Self-improving website agent that audits pages, recommends changes, waits… | [Pricing & Limits](https://www.toolworthy.ai/tool/robynn-ai) |
 | **Notra** | `FREEMIUM` | `From $100/mo` | `usenotra.com` | Tracks brand mentions and competitors in AI answers, analyzes AI traffic… | [Pricing & Limits](https://www.toolworthy.ai/tool/notra) |
 | **SellerClaw** | `FREEMIUM` | `From $10/mo` | `sellerai.com` | AI commerce agent that runs store operations across sourcing, listings, ads… | [Pricing & Limits](https://www.toolworthy.ai/tool/sellerclaw) |
 | **StoreClaw** | `FREEMIUM` | `From $19.90/mo` | `storeclaw.ai` | StoreClaw is an AI commerce platform with sales-trained agents that connect… | [Pricing & Limits](https://www.toolworthy.ai/tool/storeclaw) |

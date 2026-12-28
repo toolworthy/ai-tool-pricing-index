@@ -1,7 +1,7 @@
 {
   "source": "https://www.toolworthy.ai",
-  "updatedAt": "2026-12-21",
-  "totalTools": 177,
+  "updatedAt": "2026-12-28",
+  "totalTools": 178,
   "categoriesCount": 12,
   "tools": [
     {
@@ -347,9 +347,9 @@
       "last_modified": "2025-12-16"
     },
     {
-      "slug": "claude-sonnet-5-5",
+      "slug": "claude-opus-5-6",
       "name": "Claude",
-      "variant": "Sonnet 5.5",
+      "variant": "Opus 5.6",
       "category_slug": "ai-chatbots",
       "category_label": "AI Chatbots & Models",
       "domain": "claude.ai",
@@ -360,7 +360,7 @@
       "interval": "custom",
       "custom_unit": "per million input tokens",
       "pricing_url": "",
-      "toolworthy_url": "https://www.toolworthy.ai/tool/claude-sonnet-5-5",
+      "toolworthy_url": "https://www.toolworthy.ai/tool/claude-opus-5-6",
       "summary": "Claude is an AI assistant from Anthropic, designed for work, focused on safety, accuracy, and security",
       "last_modified": "2026-04-19"
     },
@@ -1321,13 +1321,13 @@
     {
       "slug": "ideogram-3-latest",
       "name": "Ideogram",
-      "variant": "3.0 (latest)",
+      "variant": "4.6 (latest)",
       "category_slug": "ai-image-generator",
       "category_label": "AI Image Generators",
       "domain": "ideogram.ai",
-      "pricing_model": "FREEMIUM",
-      "starting_price": "From $8/mo",
-      "amount_major": "8",
+      "pricing_model": "PAID",
+      "starting_price": "From $20/mo",
+      "amount_major": "20",
       "currency": "USD",
       "interval": "month",
       "custom_unit": "",
@@ -1641,6 +1641,24 @@
       "toolworthy_url": "https://www.toolworthy.ai/tool/rankin-ai",
       "summary": "AI visibility and GEO platform tracking brand mentions across ChatGPT, Google AI Mode, Gemini, Perplexity…",
       "last_modified": "2026-12-01"
+    },
+    {
+      "slug": "robynn-ai",
+      "name": "Robynn AI",
+      "variant": "",
+      "category_slug": "ai-seo",
+      "category_label": "AI SEO & Marketing",
+      "domain": "robynn.ai",
+      "pricing_model": "FREEMIUM",
+      "starting_price": "From $359/mo",
+      "amount_major": "359",
+      "currency": "USD",
+      "interval": "month",
+      "custom_unit": "",
+      "pricing_url": "",
+      "toolworthy_url": "https://www.toolworthy.ai/tool/robynn-ai",
+      "summary": "Self-improving website agent that audits pages, recommends changes, waits for approval, publishes, and…",
+      "last_modified": "2026-08-03"
     },
     {
       "slug": "scalenut",

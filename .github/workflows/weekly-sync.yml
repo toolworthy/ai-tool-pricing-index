@@ -28,7 +28,7 @@ jobs:
           if git status --porcelain | grep -q .; then
             git config user.name "ToolWorthy Pricing Bot"
             git config user.email "evan@toolworthy.ai"
-            git add README.md data/ categories/
+            git add README.md data/ categories/ audits/
             git commit -m "chore(data): weekly AI tool pricing index sync ($(date -u +%Y-%m-%d))"
             git push
           else

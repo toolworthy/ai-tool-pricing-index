@@ -22,6 +22,8 @@ from typing import Any
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 CATEGORIES_DIR = ROOT / "categories"
+AUDITS_DIR = ROOT / "audits"
+AUDITS_JSON = DATA_DIR / "audits.json"
 
 API_BASE = "https://www.toolworthy.ai/api/tools/get-tools-by-tag"
 SITE_BASE = "https://www.toolworthy.ai"
@@ -122,6 +124,89 @@ def format_price(tool: dict[str, Any]) -> tuple[str, str]:
         return truncate(f"{amount_str} {custom_label}", 36), major_str
     suffix = INTERVAL_LABELS.get(interval, "")
     return f"From {amount_str}{suffix}", major_str
+
+
+def build_deep_audits() -> list[dict[str, Any]]:
+    """Generate machine-readable data/audits.csv and individual audits/*.md pages from data/audits.json."""
+    if not AUDITS_JSON.exists():
+        return []
+    payload = json.loads(AUDITS_JSON.read_text(encoding="utf-8"))
+    audits = payload.get("audits") or []
+    AUDITS_DIR.mkdir(parents=True, exist_ok=True)
+
+    flat_rows: list[dict[str, str]] = []
+    for audit in audits:
+        slug = audit["slug"]
+        title = audit["title"]
+        audited_at = audit.get("auditedAt", "")
+        canon = audit["canonicalUrl"]
+        yt = audit.get("youtubeUrl", "")
+        winner = audit.get("winner", "")
+        key_trap = audit.get("keyTrap", "")
+        summary = audit.get("summary", "")
+        tools = audit.get("tools") or []
+
+        md = [
+            f"# {title}",
+            "",
+            f"> **Audited**: `{audited_at}` · **Target Query**: `{audit.get('targetQuery', '')}` · **Canonical Live Matrix**: [ToolWorthy.ai Full Guide]({canon})",
+            "",
+            f"**Short Verdict ($0 Winner)**: {winner}",
+            "",
+            f"**Primary Billing / Risk Trap**: {key_trap}",
+            "",
+            summary,
+            "",
+            "## Verified True Month-to-Month Comparison Table",
+            "",
+            "| Tool | Official Domain | Free Limit | Verified True Monthly Price | Billing / Risk Watchout | Verdict |",
+            "| :--- | :--- | :--- | :--- | :--- | :--- |",
+        ]
+        for t in tools:
+            md.append(
+                f"| **{md_escape(t['name'])}** | `{md_escape(t['domain'])}` | {md_escape(t['freeLimit'])} | `{md_escape(t['trueMonthlyPrice'])}` | {md_escape(t['billingTrap'])} | `{md_escape(t['verdict'])}` |"
+            )
+            flat_rows.append(
+                {
+                    "audit_slug": slug,
+                    "target_query": audit.get("targetQuery", ""),
+                    "audited_at": audited_at,
+                    "tool_name": t["name"],
+                    "domain": t["domain"],
+                    "free_limit": t["freeLimit"],
+                    "true_monthly_price": t["trueMonthlyPrice"],
+                    "billing_trap": t["billingTrap"],
+                    "verdict": t["verdict"],
+                    "canonical_url": canon,
+                }
+            )
+        md.extend(["", "## Live Interactive Matrix & Video Walkthrough", ""])
+        md.append(f"- **Full live interactive comparison & methodology**: [{canon}]({canon})")
+        if yt:
+            md.append(f"- **3-minute visual pricing audit (YouTube)**: [{yt}]({yt})")
+        md.append(f"- **Side-by-side 1,500+ tool comparator (no login wall)**: [{SITE_BASE}/compare]({SITE_BASE}/compare)")
+        md.append("")
+        md.append("← Back to [AI Tool Pricing Index](../README.md) · Machine-readable dataset: [`../data/audits.csv`](../data/audits.csv)")
+        md.append("")
+        (AUDITS_DIR / f"{slug}.md").write_text("\n".join(md), encoding="utf-8")
+
+    csv_fields = [
+        "audit_slug",
+        "target_query",
+        "audited_at",
+        "tool_name",
+        "domain",
+        "free_limit",
+        "true_monthly_price",
+        "billing_trap",
+        "verdict",
+        "canonical_url",
+    ]
+    with (DATA_DIR / "audits.csv").open("w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=csv_fields)
+        writer.writeheader()
+        writer.writerows(flat_rows)
+    return audits
 
 
 def main() -> int:
@@ -252,6 +337,8 @@ def main() -> int:
         )
         (CATEGORIES_DIR / f"{cat_slug}.md").write_text("\n".join(md_lines), encoding="utf-8")
 
+    audits = build_deep_audits()
+
     # Build flagship README.md
     free_count = sum(1 for r in all_rows if r["pricing_model"] == "FREE")
     freemium_count = sum(1 for r in all_rows if r["pricing_model"] == "FREEMIUM")
@@ -262,30 +349,50 @@ def main() -> int:
         "",
         "[![Synced Weekly](https://img.shields.io/badge/Synced-Weekly_via_GitHub_Actions-2563eb)](.github/workflows/weekly-sync.yml) "
         f"[![Tools Indexed](https://img.shields.io/badge/Tools_Indexed-{len(all_rows)}-10b981)](data/pricing.csv) "
+        f"[![Deep Audits](https://img.shields.io/badge/Deep_Audits-{len(audits)}-f59e0b)](data/audits.csv) "
         "[![Source](https://img.shields.io/badge/Source-ToolWorthy.ai-0f172a)](https://www.toolworthy.ai)",
         "",
-        "An open-source, weekly-updated pricing index of leading AI tools — tracking **verified starting tiers, free/freemium models, custom token/credit units, and direct audit links** across major developer, agent, video, voice, and productivity categories.",
+        "An open-source, weekly-updated pricing index of leading AI tools — tracking **verified true month-to-month prices, free-tier limits, weekly/annual billing traps, and `$0` open-source / BYOK alternatives** across major developer, agent, video, voice, and productivity categories.",
         "",
-        "Maintained by **[ToolWorthy.ai](https://www.toolworthy.ai)** — the independent AI tool buying desk auditing real pricing tiers, hidden billing limits, and `$0` open-source / BYOK alternatives across 1,500+ tools.",
+        "Maintained by **[ToolWorthy.ai](https://www.toolworthy.ai)** — the independent AI tool buying desk auditing real pricing tiers, hidden billing limits, and `$0` alternatives across 1,500+ tools (zero pay-to-rank).",
         "",
         "## Quick Links",
         "",
-        "- **Machine-readable datasets**: [`data/pricing.csv`](data/pricing.csv) · [`data/pricing.json`](data/pricing.json)",
+        "- **Machine-readable datasets**: [`data/pricing.csv`](data/pricing.csv) · [`data/pricing.json`](data/pricing.json) · [`data/audits.csv`](data/audits.csv) · [`data/audits.json`](data/audits.json)",
         "- **Interactive 3-tool comparison**: [toolworthy.ai/compare](https://www.toolworthy.ai/compare) (no login wall)",
         "- **Daily AI release & pricing signals**: [toolworthy.ai/ai-news](https://www.toolworthy.ai/ai-news) ([RSS](https://www.toolworthy.ai/ai-news.rss))",
         "- **Deep buying guides & alternatives**: [toolworthy.ai/blog](https://www.toolworthy.ai/blog) ([RSS](https://www.toolworthy.ai/blog.rss))",
         "",
-        "## Index Summary",
-        "",
-        f"- **Last synced**: `{today}`",
-        f"- **Unique tools with structured pricing**: **{len(all_rows)}** (`FREE`: {free_count} · `FREEMIUM`: {freemium_count} · `PAID`: {paid_count})",
-        f"- **Categories covered**: **{len(CATEGORIES)}**",
-        "",
-        "## Browse by Category",
-        "",
-        "| Category | Indexed Tools | Markdown Sheet | Live ToolWorthy Directory |",
-        "| :--- | ---: | :--- | :--- |",
     ]
+    if audits:
+        readme.extend(
+            [
+                "## Deep Pricing & Billing-Trap Audits (2026)",
+                "",
+                "| Audit Topic | $0 Winner | Key Billing / Risk Trap Exposed | Open Markdown Sheet | Full Live Guide |",
+                "| :--- | :--- | :--- | :--- | :--- |",
+            ]
+        )
+        for a in audits:
+            readme.append(
+                f"| **{md_escape(a['title'])}** | {md_escape(a['winner'])} | {md_escape(truncate(a['keyTrap'], 105))} | [`audits/{a['slug']}.md`](audits/{a['slug']}.md) | [Live Matrix →]({a['canonicalUrl']}) |"
+            )
+        readme.append("")
+    readme.extend(
+        [
+            "## Index Summary",
+            "",
+            f"- **Last synced**: `{today}`",
+            f"- **Unique tools with structured pricing**: **{len(all_rows)}** (`FREE`: {free_count} · `FREEMIUM`: {freemium_count} · `PAID`: {paid_count})",
+            f"- **Deep true-monthly billing audits**: **{len(audits)}** ([`data/audits.csv`](data/audits.csv))",
+            f"- **Categories covered**: **{len(CATEGORIES)}**",
+            "",
+            "## Browse by Category",
+            "",
+            "| Category | Indexed Tools | Markdown Sheet | Live ToolWorthy Directory |",
+            "| :--- | ---: | :--- | :--- |",
+        ]
+    )
     for cat_slug, cat_label in CATEGORIES:
         cnt = len(by_category.get(cat_slug, []))
         readme.append(

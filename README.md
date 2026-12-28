@@ -1,22 +1,31 @@
 # AI Tool Pricing Index (Open Dataset)
 
-[![Synced Weekly](https://img.shields.io/badge/Synced-Weekly_via_GitHub_Actions-2563eb)](.github/workflows/weekly-sync.yml) [![Tools Indexed](https://img.shields.io/badge/Tools_Indexed-177-10b981)](data/pricing.csv) [![Source](https://img.shields.io/badge/Source-ToolWorthy.ai-0f172a)](https://www.toolworthy.ai)
+[![Synced Weekly](https://img.shields.io/badge/Synced-Weekly_via_GitHub_Actions-2563eb)](.github/workflows/weekly-sync.yml) [![Tools Indexed](https://img.shields.io/badge/Tools_Indexed-178-10b981)](data/pricing.csv) [![Deep Audits](https://img.shields.io/badge/Deep_Audits-3-f59e0b)](data/audits.csv) [![Source](https://img.shields.io/badge/Source-ToolWorthy.ai-0f172a)](https://www.toolworthy.ai)
 
-An open-source, weekly-updated pricing index of leading AI tools — tracking **verified starting tiers, free/freemium models, custom token/credit units, and direct audit links** across major developer, agent, video, voice, and productivity categories.
+An open-source, weekly-updated pricing index of leading AI tools — tracking **verified true month-to-month prices, free-tier limits, weekly/annual billing traps, and `$0` open-source / BYOK alternatives** across major developer, agent, video, voice, and productivity categories.
 
-Maintained by **[ToolWorthy.ai](https://www.toolworthy.ai)** — the independent AI tool buying desk auditing real pricing tiers, hidden billing limits, and `$0` open-source / BYOK alternatives across 1,500+ tools.
+Maintained by **[ToolWorthy.ai](https://www.toolworthy.ai)** — the independent AI tool buying desk auditing real pricing tiers, hidden billing limits, and `$0` alternatives across 1,500+ tools (zero pay-to-rank).
 
 ## Quick Links
 
-- **Machine-readable datasets**: [`data/pricing.csv`](data/pricing.csv) · [`data/pricing.json`](data/pricing.json)
+- **Machine-readable datasets**: [`data/pricing.csv`](data/pricing.csv) · [`data/pricing.json`](data/pricing.json) · [`data/audits.csv`](data/audits.csv) · [`data/audits.json`](data/audits.json)
 - **Interactive 3-tool comparison**: [toolworthy.ai/compare](https://www.toolworthy.ai/compare) (no login wall)
 - **Daily AI release & pricing signals**: [toolworthy.ai/ai-news](https://www.toolworthy.ai/ai-news) ([RSS](https://www.toolworthy.ai/ai-news.rss))
 - **Deep buying guides & alternatives**: [toolworthy.ai/blog](https://www.toolworthy.ai/blog) ([RSS](https://www.toolworthy.ai/blog.rss))
 
+## Deep Pricing & Billing-Trap Audits (2026)
+
+| Audit Topic | $0 Winner | Key Billing / Risk Trap Exposed | Open Markdown Sheet | Full Live Guide |
+| :--- | :--- | :--- | :--- | :--- |
+| **Best Free AI Article Summarizer (2026): True Monthly Pricing & Free-Cap Audit** | Google NotebookLM ($0) + Chrome Built-in Gemini Side Panel ($0) | Wordtune caps free at 3 summaries/mo and still caps its $13.99/mo Advanced tier at 15 summaries/mo… | [`audits/best-free-ai-article-summarizer-2026.md`](audits/best-free-ai-article-summarizer-2026.md) | [Live Matrix →](https://www.toolworthy.ai/blog/best-ai-article-summarizer) |
+| **Best AI Job Application Tools (2026): Weekly Billing Math & Auto-Apply Ban Risk Audit** | Simplify Core ($0) + Teal Free Forever ($0) + Jobscan Free (5 ATS scans/mo) | Weekly auto-renew traps turn $13–$19.99/wk into $56–$86/mo (~2x monthly rates); mass auto-apply bots… | [`audits/best-ai-job-application-tools-2026.md`](audits/best-ai-job-application-tools-2026.md) | [Live Matrix →](https://www.toolworthy.ai/blog/best-ai-job-application-tools) |
+| **AI Voice Agent Real Per-Minute Cost Breakdown (2026): The $0.05/min Hosting Illusion** | LiveKit Agents ($0 OSS self-host) for scale; Retell / Vapi for fast managed launch | Platform hosting headlines '$0.05/min', but stacked STT + LLM tokens + neural TTS + SIP/telephony push… | [`audits/best-ai-voice-agents-pricing-2026.md`](audits/best-ai-voice-agents-pricing-2026.md) | [Live Matrix →](https://www.toolworthy.ai/blog/best-ai-voice-agents) |
+
 ## Index Summary
 
-- **Last synced**: `2026-12-21`
-- **Unique tools with structured pricing**: **177** (`FREE`: 17 · `FREEMIUM`: 106 · `PAID`: 54)
+- **Last synced**: `2026-12-28`
+- **Unique tools with structured pricing**: **178** (`FREE`: 17 · `FREEMIUM`: 106 · `PAID`: 55)
+- **Deep true-monthly billing audits**: **3** ([`data/audits.csv`](data/audits.csv))
 - **Categories covered**: **12**
 
 ## Browse by Category
@@ -33,7 +42,7 @@ Maintained by **[ToolWorthy.ai](https://www.toolworthy.ai)** — the independent
 | **AI Workflow & Automation** | 18 | [`categories/ai-workflow-generator.md`](categories/ai-workflow-generator.md) | [View & Filter →](https://www.toolworthy.ai/category/ai-workflow-generator) |
 | **AI Data Analysis** | 16 | [`categories/ai-data-analysis.md`](categories/ai-data-analysis.md) | [View & Filter →](https://www.toolworthy.ai/category/ai-data-analysis) |
 | **AI App & Website Builders** | 11 | [`categories/ai-app-builder.md`](categories/ai-app-builder.md) | [View & Filter →](https://www.toolworthy.ai/category/ai-app-builder) |
-| **AI SEO & Marketing** | 12 | [`categories/ai-seo.md`](categories/ai-seo.md) | [View & Filter →](https://www.toolworthy.ai/category/ai-seo) |
+| **AI SEO & Marketing** | 13 | [`categories/ai-seo.md`](categories/ai-seo.md) | [View & Filter →](https://www.toolworthy.ai/category/ai-seo) |
 | **AI Sales Assistants** | 14 | [`categories/ai-sales-assistant.md`](categories/ai-sales-assistant.md) | [View & Filter →](https://www.toolworthy.ai/category/ai-sales-assistant) |
 
 ## AI Coding & Code Generators (Top Snapshot)
@@ -70,14 +79,14 @@ Maintained by **[ToolWorthy.ai](https://www.toolworthy.ai)** — the independent
 
 | Tool | Model | Verified Starting Price | Full Pricing & Limits |
 | :--- | :--- | :--- | :--- |
+| **Kimi** (`kimi.com`) | `FREEMIUM` | `$0.30 per million cached input…` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/kimi-k3-1-pro) |
+| **Claude** (`claude.ai`) | `PAID` | `$4 per million input tokens` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/claude-opus-5-6) |
+| **ChatGPT** (`chatgpt.com`) | `FREEMIUM` | `From $20/mo` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/chatgpt-gpt-6-3-astra) |
 | **Muse Spark** (`meta.com`) | `FREE` | `$0 (Free)` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/muse-spark-1-3) |
 | **Gemini** (`google.com`) | `FREEMIUM` | `$0.75 per 1M input tokens until…` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/gemini-4-hydrogen) |
-| **ChatGPT** (`chatgpt.com`) | `FREEMIUM` | `From $20/mo` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/chatgpt-gpt-6-3-astra) |
-| **Claude** (`claude.ai`) | `PAID` | `$4 per million input tokens` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/claude-sonnet-5-5) |
 | **DeepSeek** (`deepseek.com`) | `FREEMIUM` | `Free tier` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/deepseek-v4-1-flash-1214) |
 | **peerco** (`peerco.app`) | `FREEMIUM` | `From $19/mo` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/peerco) |
 | **MiniMax** (`minimax.io`) | `FREEMIUM` | `Free tier` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/minimax-m4) |
-| **Z.ai** (`z.ai`) | `FREEMIUM` | `From $18/mo` | [Audit on ToolWorthy →](https://www.toolworthy.ai/tool/z-ai-glm-5-4) |
 
 → See all **25** tools in [`categories/ai-chatbots.md`](categories/ai-chatbots.md).
 
